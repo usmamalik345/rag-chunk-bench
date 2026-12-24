@@ -57,4 +57,4 @@ MIT — see [LICENSE](./LICENSE).
 
 ## Author
 
-Built by [Osama Malik](https://osamamalik.me), AI Agent Engineer in Islamabad, Pakistan. More benchmarks and engineering write-ups at [osamamalik.me/blog](https://osamamalik.me/blog/).
+Built by [Osama Malik](https://osamamalik.me), AI Agent Engineer in Islamabad, Pakistan. Full benchmark write-up at [osamamalik.me/blog/rag-chunking-strategy-benchmark.html](https://osamamalik.me/blog/rag-chunking-strategy-benchmark.html).
